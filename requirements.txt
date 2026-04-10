@@ -1,0 +1,8 @@
+anthropic
+audioop-lts
+edge-tts
+json-repair
+pdf2image
+Pillow
+pydub
+python-dotenv
